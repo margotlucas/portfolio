@@ -4,7 +4,6 @@
 **Industrial R&D - Mechanical Design - Product Development - Composite Materials**
 
 I'm a PhD-qualified Materials and Mechanical Engineer combining expertise in mechanical design, materials science, composite materials and computational engineering.
-
 My experience includes CATIA and SolidWorks, composite materials development, mechanical and thermal characterization, and computational materials science using LAMMPS, Python and Linux.
 
 I'm looking to apply my multidisciplinary background to practical industrial challenges, particularly in industrial R&D, product development and mechanical engineering.
@@ -13,12 +12,43 @@ I'm looking to apply my multidisciplinary background to practical industrial cha
 
 ---
 
-- [Technical Skills](#-technical-skills)
+- [Selected Engineering & Research Projects](#-selected-engineering--research-projects)
 - [Academic Background](#-academic-background)
 - [Leadership & Associative Involvement](#-leadership--associative-involvement)
-- [Selected Engineering & Research Projects](#-selected-engineering--research-projects)
+- [Technical Skills](#-technical-skills)
 - [What I Bring to Industrial Engineering](#-what-i-bring-to-industrial-engineering)
 - [Career Interests](#-career-interests)
+
+---
+
+## Selected Engineering & Research Projects
+
+### 1. Mechanical Design & Power Transmission System
+**Technological Baccalaureate – Motorized Street-Carver Project**
+- Designed a power transmission system.
+- Evaluated and selected the most suitable engine.
+- Contributed to mechanical design and engineering decisions.
+**Skills:** Mechanical design, power transmission, engine selection and problem-solving.
+
+### 2. Natural Fibre-Reinforced Composite Materials
+**Glass Fibre/PP and Flax Fibre/PP**
+- Composite material preparation.
+- Preliminary dynamic tensile investigations.
+- Thermal characterization of flax fibres.
+- Investigation of material behaviour and engineering properties.
+**Applications:** Automotive components, lightweight structures and sustainable materials.
+
+### 3. Thermal Behaviour of Flax Fibre-Reinforced Polypropylene Laminates
+Scientific research investigating morphology evolution and thermal conductivity in flax-reinforced polypropylene laminates.
+[On the relationship of morphology evolution and thermal conductivity of flax reinforced polypropylene laminates](https://www.researchgate.net/publication/369416815_On_the_relationship_of_morphology_evolution_and_thermal_conductivity_of_flax_reinforced_polypropylene_laminates)
+
+### 4. Computational Materials Science – Hydrogen and Dislocations in α-Iron
+**PhD Research – La Rochelle Université**
+- Atomistic simulations using LAMMPS.
+- Python for scientific programming and data processing.
+- Linux working environment.
+- Molecular statics and computational modelling.
+
 
 ---
 
@@ -54,36 +84,6 @@ Beyond my academic and engineering background, I have been actively involved in 
   - Contributed to sponsorship development and partner relations.
 - **2018–2019 – Student Event Organiser, Preparatory School TSI**
   - Organised student integration and end-of-year events.
-  
----
-
-## Selected Engineering & Research Projects
-
-### 1. Mechanical Design & Power Transmission System
-**Technological Baccalaureate – Motorized Street-Carver Project**
-- Designed a power transmission system.
-- Evaluated and selected the most suitable engine.
-- Contributed to mechanical design and engineering decisions.
-**Skills:** Mechanical design, power transmission, engine selection and problem-solving.
-
-### 2. Natural Fibre-Reinforced Composite Materials
-**Glass Fibre/PP and Flax Fibre/PP**
-- Composite material preparation.
-- Preliminary dynamic tensile investigations.
-- Thermal characterization of flax fibres.
-- Investigation of material behaviour and engineering properties.
-**Applications:** Automotive components, lightweight structures and sustainable materials.
-
-### 3. Thermal Behaviour of Flax Fibre-Reinforced Polypropylene Laminates
-Scientific research investigating morphology evolution and thermal conductivity in flax-reinforced polypropylene laminates.
-[On the relationship of morphology evolution and thermal conductivity of flax reinforced polypropylene laminates](https://www.researchgate.net/publication/369416815_On_the_relationship_of_morphology_evolution_and_thermal_conductivity_of_flax_reinforced_polypropylene_laminates)
-
-### 4. Computational Materials Science – Hydrogen and Dislocations in α-Iron
-**PhD Research – La Rochelle Université**
-- Atomistic simulations using LAMMPS.
-- Python for scientific programming and data processing.
-- Linux working environment.
-- Molecular statics and computational modelling.
 
 ---
 
