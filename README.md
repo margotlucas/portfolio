@@ -1,6 +1,5 @@
 
-# 👋 Hi, I'm Margot Lucas
-
+# Margot Lucas - Portfolio
 ### Materials & Mechanical Engineer - PhD
 **Industrial R&D - Mechanical Design - Product Development - Composite Materials**
 
