@@ -151,7 +151,7 @@ I'm always interested in connecting with engineers, recruiters, technical manage
 💼 [LinkedIn](https://www.linkedin.com/in/margot-lucas-026652159/)
 📚 [ResearchGate](https://www.researchgate.net/profile/Margot-Lucas?ev=hdr_xprf)
 🐙 [GitHub](https://github.com/margotlucas)
-📧 [Email](margot.lucas74@gmail.com)
+📧 at margot.lucas74@gmail.com
 
 📍 Open to relocation to Norway
 🇪🇺 EU citizen
