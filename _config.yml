@@ -1,6 +1,6 @@
 title: "Margot LUCAS"
 logo: img/imgML.PhDdefense.jpg
 description: "Portfolio Materials & Mechanical Dr.Engineer"
-show_downloads: False
-theme: jekyll-remote-theme
-lang: fr
+show_downloads: true
+theme: jekyll-theme-minimal
+lang: en
