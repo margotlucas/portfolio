@@ -8,7 +8,7 @@ My experience includes CATIA and SolidWorks, composite materials development, me
 
 I'm looking to apply my multidisciplinary background to practical industrial challenges, particularly in industrial R&D, product development and mechanical engineering.
 
-📍 Open to opportunities in Switzerland and Norway - EU Citizen
+📍 Open to opportunities in Norway - EU Citizen
 
 ---
 
@@ -153,5 +153,5 @@ I'm always interested in connecting with engineers, recruiters, technical manage
 🐙 [GitHub](https://github.com/margotlucas)
 📧 at margot.lucas74@gmail.com
 
-📍 Open to relocation to Norway
+📍 Ready to relocation to Norway!
 🇪🇺 EU citizen
